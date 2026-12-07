@@ -5,4 +5,4 @@ android { namespace="nl.tader.email"; compileSdk=36
  compileOptions { sourceCompatibility=JavaVersion.VERSION_17; targetCompatibility=JavaVersion.VERSION_17 }
  
 }
-dependencies { implementation(project(":toolkit"));implementation(project(":chat"));testImplementation("junit:junit:4.13.2");testImplementation("org.robolectric:robolectric:4.17"); }
+dependencies { implementation(project(":toolkit"));implementation(project(":network"));testImplementation("junit:junit:4.13.2");testImplementation("org.robolectric:robolectric:4.17"); }
